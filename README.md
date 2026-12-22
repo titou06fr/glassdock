@@ -23,6 +23,10 @@ Rien à installer, le compilateur C# fourni par Windows suffit :
 
 Au premier lancement, GlassDock s'inscrit au démarrage de Windows (réglable dans ses paramètres). Les réglages sont dans `%APPDATA%\GlassDock`.
 
+## Licence
+
+[MIT](LICENSE)
+
 ---
 
 Construit par Thierry « T-tøø » en dialoguant avec [Claude Code](https://claude.com/claude-code). D'autres projets sur [mon portfolio](https://titou06fr.github.io/portfolio/).

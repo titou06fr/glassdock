@@ -1,0 +1,4 @@
+*.exe
+*.log
+config.json
+.claude/
